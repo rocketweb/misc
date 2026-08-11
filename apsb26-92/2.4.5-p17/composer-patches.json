@@ -1,0 +1,27 @@
+{
+    "extra": {
+        "patches": {
+            "magento/magento2-base": {
+                "APSB26-92 August 2026 security release (os-245p17) for Magento 2.4.5-p17": "patches/magento-magento2-base--apsb26-92-os-245p17.patch"
+            },
+            "magento/module-cms": {
+                "APSB26-92 August 2026 security release (os-245p17) for Magento 2.4.5-p17": "patches/magento-module-cms--apsb26-92-os-245p17.patch"
+            },
+            "magento/module-company": {
+                "APSB26-92 August 2026 security release (b2b-134p17) for Magento 2.4.5-p17": "patches/magento-module-company--apsb26-92-b2b-134p17.patch"
+            },
+            "magento/module-company-graph-ql": {
+                "APSB26-92 August 2026 security release (b2b-134p17) for Magento 2.4.5-p17": "patches/magento-module-company-graph-ql--apsb26-92-b2b-134p17.patch"
+            },
+            "magento/module-customer": {
+                "APSB26-92 August 2026 security release (os-245p17) for Magento 2.4.5-p17": "patches/magento-module-customer--apsb26-92-os-245p17.patch"
+            },
+            "magento/module-gift-registry": {
+                "APSB26-92 August 2026 security release (commerce-245p17) for Magento 2.4.5-p17": "patches/magento-module-gift-registry--apsb26-92-commerce-245p17.patch"
+            },
+            "magento/module-review": {
+                "APSB26-92 August 2026 security release (os-245p17) for Magento 2.4.5-p17": "patches/magento-module-review--apsb26-92-os-245p17.patch"
+            }
+        }
+    }
+}

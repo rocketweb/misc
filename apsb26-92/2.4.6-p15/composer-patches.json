@@ -1,0 +1,29 @@
+{
+    "extra": {
+        "patches": {
+            "magento/magento2-base": {
+                "APSB26-92 August 2026 security release (os-246p15) for Magento 2.4.6-p15": "patches/magento-magento2-base--apsb26-92-os-246p15.patch"
+            },
+            "magento/module-cms": {
+                "APSB26-92 August 2026 security release (os-246p15) for Magento 2.4.6-p15": "patches/magento-module-cms--apsb26-92-os-246p15.patch"
+            },
+            "magento/module-company": {
+                "APSB26-92 August 2026 security release (b2b-142p10) for Magento 2.4.6-p15": "patches/magento-module-company--apsb26-92-b2b-142p10.patch",
+                "APSB26-92 August 2026 security release (b2b-152p5) for Magento 2.4.6-p15": "patches/magento-module-company--apsb26-92-b2b-152p5.patch"
+            },
+            "magento/module-company-graph-ql": {
+                "APSB26-92 August 2026 security release (b2b-142p10) for Magento 2.4.6-p15": "patches/magento-module-company-graph-ql--apsb26-92-b2b-142p10.patch",
+                "APSB26-92 August 2026 security release (b2b-152p5) for Magento 2.4.6-p15": "patches/magento-module-company-graph-ql--apsb26-92-b2b-152p5.patch"
+            },
+            "magento/module-customer": {
+                "APSB26-92 August 2026 security release (os-246p15) for Magento 2.4.6-p15": "patches/magento-module-customer--apsb26-92-os-246p15.patch"
+            },
+            "magento/module-gift-registry": {
+                "APSB26-92 August 2026 security release (commerce-246p15) for Magento 2.4.6-p15": "patches/magento-module-gift-registry--apsb26-92-commerce-246p15.patch"
+            },
+            "magento/module-review": {
+                "APSB26-92 August 2026 security release (os-246p15) for Magento 2.4.6-p15": "patches/magento-module-review--apsb26-92-os-246p15.patch"
+            }
+        }
+    }
+}
